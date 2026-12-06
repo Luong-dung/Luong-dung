@@ -8,7 +8,7 @@ I'm studying Data Science at VNU University of Science (HUS), Hanoi. I enjoy sol
 
 ## Awards
 
-- **Bronze Medal, 2026** — ICPC Vietnam National Programming Contest.
+- **Bronze Medal, 2026** — International Collegiate Programming Contest – Vietnam National.
 - **Third Prize, 2025** — Vietnam Student Informatics Olympiad, Specialized Division.
 - **Honorable Mention, 2024** — Vietnam Student Informatics Olympiad, Specialized Division.
 - **LeetCode:** contest rating 1807, 280 problems solved · **AtCoder:** peak rating 1610.
