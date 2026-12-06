@@ -28,4 +28,4 @@ I'm studying Data Science at VNU University of Science (HUS), Hanoi. I enjoy sol
 - [AI / ML / Data CV (PDF)](https://github.com/Luong-dung/portfolio/raw/refs/heads/master/public/cv/CV_Luong_Dung_AI_ML_Data.pdf)
 - Email: [luongdung90050101@gmail.com](mailto:luongdung90050101@gmail.com)
 
-Interested in internship opportunities in software engineering, algorithms, AI, and data science.
+
