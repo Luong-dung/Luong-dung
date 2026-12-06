@@ -6,25 +6,6 @@ I'm studying Data Science at VNU University of Science (HUS), Hanoi. I enjoy sol
 
 [Portfolio](https://luong-dung.github.io/portfolio/) · [Source](https://github.com/Luong-dung/portfolio) · [LeetCode](https://leetcode.com/u/__covetot__/) · [AtCoder](https://atcoder.jp/users/Luongdung) · [Email](mailto:luongdung90050101@gmail.com)
 
-## Selected projects
-
-### Sign Language Recognition
-
-A 100-class video classification pipeline using Python, PyTorch, and OpenCV, covering frame sampling, preprocessing, augmentation, training, and inference.
-
-- Experimented with pretrained CNN backbones and Transformer-based temporal modeling.
-- Investigated duplicate samples, validation leakage, and class imbalance.
-- Achieved **74.57% Macro-F1** on the private test set of the 2025 OLP AI task, used for practice.
-
-### Large-Scale N-Puzzle Solver
-
-A university group project in C++, exploring search strategies and large-board optimization.
-
-- Designed a macro-based strategy using alternating row/column operations with BFS fallback.
-- Compared BFS, IDA*, and hybrid search approaches.
-- Benchmarked an AI-optimized implementation on **1000 × 1000 boards**: **21/30 solved** within **10 seconds / 1 GB RAM**; successful runs averaged **9.00 seconds**.
-- Directed AI-assisted implementation and iterative optimization of the strategy.
-
 ## Awards
 
 - **Bronze Medal, 2026** — ICPC Vietnam National Programming Contest.
